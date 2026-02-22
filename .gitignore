@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# React Native
+MyTocusApp/node_modules/
+MyTocusApp/npm-debug.log
+MyTocusApp/yarn-error.log
+
+# Android
+MyTocusApp/android/.gradle/
+MyTocusApp/android/build/
+MyTocusApp/android/app/build/
+MyTocusApp/android/.idea/
+MyTocusApp/android/local.properties
+*.apk
+*.aab
+
+# iOS
+MyTocusApp/ios/Pods/
+MyTocusApp/ios/build/
+MyTocusApp/ios/*.xcworkspace/xcuserdata/
+MyTocusApp/ios/*.xcodeproj/xcuserdata/
+MyTocusApp/ios/*.xcodeproj/project.xcworkspace/xcuserdata/
+*.ipa
+
+# Bundle
+MyTocusApp/vendor/bundle/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
